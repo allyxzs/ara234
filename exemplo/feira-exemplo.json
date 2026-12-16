@@ -1,0 +1,18 @@
+{
+  "feira": "Feira da Praça (exemplo fictício)",
+  "grade": {"linhas": 3, "colunas": 4},
+  "barracas": [
+    {"expositor": "Ana", "produto": "Doces caseiros", "linha": 1, "coluna": 1, "turnos": ["manha", "tarde"]},
+    {"expositor": "Beto", "produto": "Livros usados", "linha": 1, "coluna": 2, "turnos": ["manha"]},
+    {"expositor": "Cida", "produto": "Plantas e mudas", "linha": 1, "coluna": 3, "turnos": ["manha", "tarde", "noite"]},
+    {"expositor": "Davi", "produto": "Roupas de brechó", "linha": 2, "coluna": 1, "turnos": ["tarde"]},
+    {"expositor": "Elisa", "produto": "Artesanato em madeira", "linha": 2, "coluna": 2, "turnos": ["tarde", "noite"]},
+    {"expositor": "Fabio", "produto": "Queijos da roça", "linha": 2, "coluna": 4, "turnos": ["manha"]},
+    {"expositor": "Gabi", "produto": "Bijuterias", "linha": 3, "coluna": 2, "turnos": ["noite"]},
+    {"expositor": "Heitor", "produto": "Discos de vinil", "linha": 3, "coluna": 3, "turnos": ["tarde", "noite"]}
+  ],
+  "fila_espera": [
+    {"expositor": "Iris", "produto": "Velas aromáticas", "turnos": ["tarde"]},
+    {"expositor": "João", "produto": "Mel e própolis", "turnos": ["manha", "tarde"]}
+  ]
+}
